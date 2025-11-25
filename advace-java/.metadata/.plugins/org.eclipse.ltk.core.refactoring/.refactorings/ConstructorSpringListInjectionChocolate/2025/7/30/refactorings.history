@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ConstructorSpringListInjectionChocolate/src/main/java/carDriver.xml&apos; to &apos;chocolate.xml&apos;" description="Rename resource &apos;carDriver.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/carDriver.xml" name="chocolate.xml" stamp="1753328900933" updateReferences="true"/>
+</session>

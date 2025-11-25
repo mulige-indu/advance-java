@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+            <bean class="org.jsp.Student" id="student1">
+            	<constructor-arg name="id" value="1"></constructor-arg>
+            	<constructor-arg name="name" value="indu"></constructor-arg>
+            	<constructor-arg name="email" value="indu@gmail.com"></constructor-arg>
+            	<constructor-arg name="password" value="indu123"></constructor-arg>
+            	<constructor-arg name="address" value="mlk"></constructor-arg>
+            </bean>
+         <!-- Beans -->   
+</beans>

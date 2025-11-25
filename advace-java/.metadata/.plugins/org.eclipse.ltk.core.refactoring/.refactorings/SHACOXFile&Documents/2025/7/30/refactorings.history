@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHACOXFile&amp;Documents/src/main/java/field.xml&apos; to &apos;file.xml&apos;" description="Rename resource &apos;field.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/field.xml" name="file.xml" stamp="1753414980416" updateReferences="true"/>
+</session>

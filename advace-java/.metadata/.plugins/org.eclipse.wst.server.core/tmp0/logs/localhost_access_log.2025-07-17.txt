@@ -1,0 +1,14 @@
+127.0.0.1 - - [17/Jul/2025:08:41:07 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:41:10 +0530] "GET /HibernateWEB/WelcomePage.jsp HTTP/1.1" 200 916
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:41:10 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:41:13 +0530] "GET /HibernateWEB/BranchLogin.jsp? HTTP/1.1" 200 937
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:41:31 +0530] "POST /HibernateWEB/BranchLogin.jsp HTTP/1.1" 200 1483
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:43:11 +0530] "GET /HibernateWEB/BranchLogin.jsp? HTTP/1.1" 200 1246
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:43:29 +0530] "POST /HibernateWEB/BranchLogin.jsp HTTP/1.1" 200 1483
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:43:33 +0530] "GET /HibernateWEB/BranchProfile.jsp? HTTP/1.1" 200 1021
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:45:02 +0530] "GET /HibernateWEB/BranchProfile.jsp? HTTP/1.1" 200 1595
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:45:31 +0530] "GET /HibernateWEB/BranchProfile.jsp? HTTP/1.1" 200 1595
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:45:47 +0530] "GET /HibernateWEB/BranchProfile.jsp? HTTP/1.1" 200 1595
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:46:03 +0530] "GET /HibernateWEB/BranchProfile.jsp? HTTP/1.1" 200 1606
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:46:31 +0530] "GET /HibernateWEB/BranchLogin.jsp? HTTP/1.1" 200 1246
+0:0:0:0:0:0:0:1 - - [17/Jul/2025:08:46:40 +0530] "POST /HibernateWEB/BranchLogin.jsp HTTP/1.1" 200 1483

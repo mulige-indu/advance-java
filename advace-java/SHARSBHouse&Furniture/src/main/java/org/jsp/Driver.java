@@ -1,0 +1,13 @@
+package org.jsp;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class Driver {
+	public static void main(String[] args) {
+//		Loose Coupling IOC
+		ApplicationContext context=new ClassPathXmlApplicationContext("house.xml");
+		House house=(House) context.getBean("house");
+		System.out.println(house);
+	}
+}

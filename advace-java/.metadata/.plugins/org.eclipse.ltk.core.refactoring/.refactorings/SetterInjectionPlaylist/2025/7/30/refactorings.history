@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SetterInjectionPlaylist/src/main/java/gym.xml&apos; to &apos;playlist.xml&apos;" description="Rename resource &apos;gym.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/gym.xml" name="playlist.xml" stamp="1753253427920" updateReferences="true"/>
+</session>

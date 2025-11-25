@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARCBZoo&amp;Animal/src/main/java/painter.xml&apos; to &apos;zoo.xml&apos;" description="Rename resource &apos;painter.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/painter.xml" name="zoo.xml" stamp="1753259643612" updateReferences="true"/>
+</session>

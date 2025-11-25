@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ConstructinjectorCollege/src/main/java/product.xml&apos; to &apos;college.xml&apos;" description="Rename resource &apos;product.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/product.xml" name="college.xml" stamp="1753251873009" updateReferences="true"/>
+</session>

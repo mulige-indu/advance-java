@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;CalculatorWithJSP/src/main/webapp/calculator.jsp&apos; to &apos;result.jsp&apos;" description="Rename resource &apos;calculator.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/calculator.jsp" name="result.jsp" stamp="1749875778089" updateReferences="true"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Address.java&apos; to &apos;ConstructorValueInjectionSpringHasAConfigurationNoXml/src/main/java/org.jsp&apos;&#x0D;&#x0A;- Original project: &apos;ConstructorValueInjectionSpringHasAConfigurationNoXml&apos;&#x0D;&#x0A;- Destination element: &apos;ConstructorValueInjectionSpringHasAConfigurationNoXml/src/main/java/org.jsp&apos;&#x0D;&#x0A;- Original element: &apos;org.jsp.Address.java&apos;" description="Copy compilation unit" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.jsp" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.jsp{Address.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1753414361255" units="1" version="1.0"/>
+</session>

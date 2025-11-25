@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;DeleteEmployeeById.java&apos; to &apos;Student/src/main/java/org.jsp&apos;&#x0D;&#x0A;- Original project: &apos;Project1&apos;&#x0D;&#x0A;- Destination element: &apos;Student/src/main/java/org.jsp&apos;&#x0D;&#x0A;- Original element: &apos;org.jsp.DeleteEmployeeById.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="=Student/src\/main\/java&lt;org.jsp" element1="/src\/main\/java&lt;org.jsp{DeleteEmployeeById.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1749367020970" units="1" version="1.0"/>
+</session>

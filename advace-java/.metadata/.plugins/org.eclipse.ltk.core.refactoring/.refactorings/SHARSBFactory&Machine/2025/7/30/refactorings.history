@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARSBFactory&amp;Machine/src/main/java/event.xml&apos; to &apos;factory.xml&apos;" description="Rename resource &apos;event.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/event.xml" name="factory.xml" stamp="1753285653437" updateReferences="true"/>
+</session>

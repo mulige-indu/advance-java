@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARSBEvent&amp;Venue/src/main/java/game.xml&apos; to &apos;event.xml&apos;" description="Rename resource &apos;game.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/game.xml" name="event.xml" stamp="1753284722424" updateReferences="true"/>
+</session>

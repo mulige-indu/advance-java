@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARCBPainter&amp;Brush/src/main/java/laptop.xml&apos; to &apos;painter.xml&apos;" description="Rename resource &apos;laptop.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/laptop.xml" name="painter.xml" stamp="1753257623262" updateReferences="true"/>
+</session>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+            <bean class="org.jsp.Tv" id="tv">
+            	<constructor-arg name="id" value="1"></constructor-arg>
+            	<constructor-arg name="name" value="sony"></constructor-arg>
+            	<constructor-arg name="remote" ref="remote"></constructor-arg>
+            </bean>
+            <bean class="org.jsp.Remote" id="remote">
+            	<constructor-arg name="id" value="2"></constructor-arg>
+            	<constructor-arg name="price" value="130"></constructor-arg>
+            </bean>
+         <!-- Beans -->   
+</beans>

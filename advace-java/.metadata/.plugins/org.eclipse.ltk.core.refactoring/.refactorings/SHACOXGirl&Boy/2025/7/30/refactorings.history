@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHACOXGirl&amp;Boy/src/main/java/ocean.xml&apos; to &apos;girl.xml&apos;" description="Rename resource &apos;ocean.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/ocean.xml" name="girl.xml" stamp="1753412838441" updateReferences="true"/>
+</session>

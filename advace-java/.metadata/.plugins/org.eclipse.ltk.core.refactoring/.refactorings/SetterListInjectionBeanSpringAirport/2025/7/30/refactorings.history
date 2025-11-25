@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SetterListInjectionBeanSpringAirport/src/main/java/bank.xml&apos; to &apos;airport.xml&apos;" description="Rename resource &apos;bank.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/bank.xml" name="airport.xml" stamp="1753375789526" updateReferences="true"/>
+</session>

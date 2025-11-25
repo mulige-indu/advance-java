@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARSBCinema&amp;Screen/src/main/java/house.xml&apos; to &apos;cinema.xml&apos;" description="Rename resource &apos;house.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/house.xml" name="cinema.xml" stamp="1753287602990" updateReferences="true"/>
+</session>

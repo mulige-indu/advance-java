@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;EcommerceWebsite/src/main/webapp/login.jsp&apos; to &apos;sklogin.jsp&apos;" description="Rename resource &apos;login.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/login.jsp" name="sklogin.jsp" stamp="1749704218127" updateReferences="true"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SHARCBTrainer&amp;Track/src/main/java/tv.xml&apos; to &apos;train.xml&apos;" description="Rename resource &apos;tv.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/tv.xml" name="train.xml" stamp="1753259394414" updateReferences="true"/>
+</session>

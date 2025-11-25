@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SpringConfigurationOneXmlMovies/src/main/java/student.xml&apos; to &apos;movies.xml&apos;" description="Rename resource &apos;student.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/student.xml" name="movies.xml" stamp="1753376428579" updateReferences="true"/>
+</session>
